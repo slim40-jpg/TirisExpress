@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "707318719695",
+    "firebase_url": "https://marketingproj-968d4-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "marketingproj-968d4",
+    "storage_bucket": "marketingproj-968d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707318719695:android:f3cef17b1550aaac0743ba",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH0CmZxfuG1-Jxh-mSUf3ESZNbex8XmME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707318719695:android:844801dff3c3a7fa0743ba",
+        "android_client_info": {
+          "package_name": "com.example.marketing_proj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH0CmZxfuG1-Jxh-mSUf3ESZNbex8XmME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707318719695:android:09bf0f77f62794f80743ba",
+        "android_client_info": {
+          "package_name": "com.tirisdev.tirisExpress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH0CmZxfuG1-Jxh-mSUf3ESZNbex8XmME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
